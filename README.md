@@ -84,5 +84,3 @@ npm start
 ## Notes
 
 Do not commit real OAuth credentials. The `.env` file is intentionally ignored by Git.
-
-This repository is only a simple source-code reference for a read-only Reddit API use case.
